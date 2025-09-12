@@ -1,4 +1,4 @@
-import { calculateportfolioPerformance } from "../src/portfolio/portfolioperformance";
+import { calculateportfolioPerformance } from "../src/portfolio/portfolioPerformance";
  
 describe("calculateportofolioPerformance", () => {
     it("should calculate when there is a profit", () => {
